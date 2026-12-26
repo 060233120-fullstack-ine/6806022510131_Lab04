@@ -83,3 +83,5 @@ export function createApi(): (request: ApiRequest) => ApiResponse {
     return fail(405, `ใช้ ${method} กับ ${path} ไม่ได้`);
   };
 }
+
+
